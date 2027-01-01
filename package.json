@@ -10,9 +10,9 @@
     "check": "astro check"
   },
   "dependencies": {
-    "astro": "7.4.13",
-    "@astrojs/starlight": "0.43.2",
-    "@astrojs/markdown-remark": "^7.3.10"
+    "astro": "7.5.4",
+    "@astrojs/starlight": "0.43.4",
+    "@astrojs/markdown-remark": "^7.4.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
